@@ -1,10 +1,11 @@
 
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ![8273489](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3plZXhqbHliM2lyaXo1cnBmbDI0MzJyeHNrZ3dtcmx0cXU5aXNyeiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/4HhJOgWLWMcrIcuCxq/giphy.gif)
-
 
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=ldyc4agxdg0qbdd1wigoyvno6&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=7dabe8&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ![56543](https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbndydGo3YXU3YnAyZHRxbHBtamdzMTQ2ZjF4M2lkb2RxNmhsaG0wdCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/7tHFWuK5ikfZWJyOvt/giphy.gif)
+<p align="center">
+<img width="480" height="320" alt="i" src="https://github.com/user-attachments/assets/a12d76c2-3f9e-4925-8f7f-159af063b962" />
+</p>
+
 
 <p align="center">
 <a href="https://kindahatethis.straw.page"> 
