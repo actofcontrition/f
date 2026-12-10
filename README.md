@@ -1,7 +1,5 @@
 
-<p align="center">
-<img width="480" height="320" alt="gif (8)" src="https://github.com/user-attachments/assets/70e51c58-8eb5-4391-9f1d-d90ed4ebf54f" />
-</p>
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ![YHEDSAUIDJHSBGHDUZJHBAHIK](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3plZXhqbHliM2lyaXo1cnBmbDI0MzJyeHNrZ3dtcmx0cXU5aXNyeiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/4HhJOgWLWMcrIcuCxq/giphy.gif)
 
 
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=ldyc4agxdg0qbdd1wigoyvno6&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=7dabe8&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
